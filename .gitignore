@@ -1,0 +1,11 @@
+# Working plans and tracked directory marker
+/.agents/plans/*
+!/.agents/plans/.gitkeep
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Local release tooling state
+/.release-command.lock
+/.release-recovery/

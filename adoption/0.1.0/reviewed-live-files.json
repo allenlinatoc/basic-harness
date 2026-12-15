@@ -1,0 +1,22 @@
+{
+    "version":  "0.1.0",
+    "manifestSha256":  "38a93c39f94a42249dcbc82abd183c9e6bd72d00904bb319f2a35cbd303c409c",
+    "reviewedLiveFiles":  [
+                              {
+                                  "path":  "AGENTS.md",
+                                  "sha256":  "3f74d6334c7e441f84ee25574c21305419059a99e6cc5a4013f608fcc09f094c"
+                              },
+                              {
+                                  "path":  ".agents/instructions/README.md",
+                                  "sha256":  "8e1ae024fb1c71f2cebc63c13214c718b67155d61ca90d92af07e8004f1b2e52"
+                              },
+                              {
+                                  "path":  ".agents/instructions/project-workflow.md",
+                                  "sha256":  "9024add4f44880aae5d068a01a17b488aef2ca4657219e899615b44ad19d464b"
+                              },
+                              {
+                                  "path":  ".agents/skills/verify-change/SKILL.md",
+                                  "sha256":  "f80e7ca27be7fd4543e9a9c9dd7c49160d2e689d8266bd786601090147f007bc"
+                              }
+                          ]
+}

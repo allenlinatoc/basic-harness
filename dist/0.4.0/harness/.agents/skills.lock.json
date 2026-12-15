@@ -1,0 +1,106 @@
+{
+  "formatVersion": 1,
+  "folderSha256Format": "SHA-256 of UTF-8 lines containing lowercase file SHA-256, two spaces, skill-relative path with /, and LF, sorted ordinally with a final LF",
+  "skills": [
+    {
+      "name": "verify-change",
+      "origin": "project-authored",
+      "source": {
+        "path": ".custom/verify-change"
+      },
+      "files": [
+        {
+          "sha256": "78052e290623758914583dfa8996f7e285c54456e122e07f00a6888c8baa412b",
+          "path": "SKILL.md"
+        }
+      ],
+      "folderSha256": "5bd0b8e17f122e1e66714b36a2837a55daa2aa7ea41436f0bfddb4f564afb1e9"
+    },
+    {
+      "name": "business-analysis",
+      "origin": "project-authored",
+      "source": {
+        "path": ".custom/business-analysis"
+      },
+      "files": [
+        {
+          "sha256": "ac6cc35591e1d014ad0da1f15dc7dd45d1227b1a1684621f2ba11af40861a7d4",
+          "path": "SKILL.md"
+        }
+      ],
+      "folderSha256": "d4ac800910f2b540dfba6d66c742ed322457d0d17a2d77cbc74094a59d3532d9"
+    },
+    {
+      "name": "solution-architecture",
+      "origin": "project-authored",
+      "source": {
+        "path": ".custom/solution-architecture"
+      },
+      "files": [
+        {
+          "sha256": "ef58098dca4e8d262633c76f90f5a5ad5857fd9e69c2234787e7e2ee35908a0e",
+          "path": "SKILL.md"
+        }
+      ],
+      "folderSha256": "268cd33e672b648b21eba85e91ad981d52ea62673d801313ba594adc166709f1"
+    },
+    {
+      "name": "file-checksums",
+      "origin": "project-authored",
+      "source": {
+        "path": ".custom/file-checksums"
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f1ce3973cde5631defbdccc47ae19fd4a151727248f5fd80eef660e18cad6dd9"
+        },
+        {
+          "path": "tools/verify-skill-lock.ps1",
+          "sha256": "ded0ffb30c6bcbe50e5228c645b756031a35bee619342da733bf964d4ba67ce4"
+        }
+      ],
+      "folderSha256": "18f285de768f1baca7421bc12b533fa982a5b290e075ad1bd8689dcafcb2f852"
+    },
+    {
+      "name": "codex-role-config",
+      "origin": "project-authored",
+      "source": {
+        "path": ".custom/codex-role-config"
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "24fa379ca1b6c45387624b98e0acc648b2c6ff0e61c284438a3353459ae9222a"
+        }
+      ],
+      "folderSha256": "d678b108b24793c48db4fd67cafcf5b4c4c9aeb612cd57c3478b27b122c7928a"
+    },
+    {
+      "name": "web-caching",
+      "origin": "project-authored",
+      "source": {
+        "path": ".custom/web-caching"
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5ec7382c642b97e0bd937b33aa7550e1346ac8576351ffe9811e7b82a6851b6a"
+        },
+        {
+          "path": "tools/cache-common.ps1",
+          "sha256": "ad2a564bb7541cc6853df0f9121c577c4c95d866c5bbe3567b60fd5d7853e7f9"
+        },
+        {
+          "path": "tools/find-cached-page.ps1",
+          "sha256": "cb51c6c03bc49d18ce98f66a682133f6f89e12690b6effa3ca4fd7a89cc52ab7"
+        },
+        {
+          "path": "tools/remove-obsolete-cache.ps1",
+          "sha256": "2e8e046bd80444fd7e32f22a1346d83c95ada54537d2ee08f7aec04670aacca6"
+        }
+      ],
+      "folderSha256": "a2418e3b6f8af5e1767ae4fd41fd04354b52a240e7f71ea7662073ae47256c31"
+    }
+  ]
+}

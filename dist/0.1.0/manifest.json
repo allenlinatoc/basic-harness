@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "version": "0.1.0",
+  "files": {
+    ".agents/agents/business-analyst.toml": "cd8ed279d04682f62c83652535d13e74b32e8aaa60d29bd4a013b29f533605cb",
+    ".agents/agents/developer.toml": "2a6539104e8cbfc010c020825a29361129bd9429b15c55ad24052f92190c5059",
+    ".agents/agents/qa-engineer.toml": "1d9feea7cfcb7fa4c3a5231219cc0a284f55fb66ad2b2e38c896a1896f5a21be",
+    ".agents/agents/solution-architect.toml": "11b889235d81961e892fb74fb5198f7e5977d871868e40acb9d663b0946c7a95",
+    ".agents/instructions/README.md": "44724c39d727d26bdc51d4a72a754db5b75058c7fed05d772fadf3d2251f65d2",
+    ".agents/instructions/agent-routing.md": "6e409802004e15cbb22c4738bb1f9ddf889b08e0501af3c3d0f33b65941a7464",
+    ".agents/instructions/artifact-storage.md": "78b18c98f839b82e165f6f66ecac9d1262b5c8d6f535b09e43e801ffbcbe55a9",
+    ".agents/instructions/code-navigation.md": "ea9efa13ed47e168053e996b51f18760ca719a0352ab120dfbdb64c75727d508",
+    ".agents/instructions/project-workflow.md": "c5b1922a05a706dcbd591667d5338dfa094e45de72c1f9ffd7c7d1dc3f1c24dd",
+    ".agents/skills.lock.json": "4858c75e00ce0888d3a81770587404bdaaa1d34f39c71ff5f7dc0a5ec2bda77f",
+    ".agents/skills/verify-change/SKILL.md": "78052e290623758914583dfa8996f7e285c54456e122e07f00a6888c8baa412b",
+    ".agents/templates/adr.md": "235d8db61c3574eecc57dc002c56835fc2dcf3a0a93c285a3ccaf847b96c2d8d",
+    ".agents/templates/architecture.md": "6c12b93a8243f5f3f10fa7a712c0b2b3fda0793526b69b9cb44a182ef8e8dae1",
+    ".agents/templates/design.md": "287a651c310e4dac30cfdd799a19f6e0a5591d70969926f08e4e6ed8436e9850",
+    ".agents/templates/plan.md": "6c6c4aa9a07beeedb563bfe76411375c50a94525651c2f1d5959fb6e54cda6c9",
+    ".agents/templates/requirements.md": "c04f2ff9c27bb174a21acdb7afa4f12153b0c9630bbe2ff04df6b962ee2d51d5",
+    "AGENTS.md": "eb1e30c9a81f76a75647ccd7234997aeef168f6f22feec2267cb3a410e5cbdab",
+    "CLAUDE.md": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+    "GEMINI.md": "42fbbc9d55ee0d149c90e4bf93abe8b7278a5482b232be6f5bfc59cc0465e694",
+    "README.md": "8947c3b7526691bf6dbd347f64295b88cbb107aed5eb949691a81fe7c0c923c0"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "version": "0.5.0",
+  "files": {
+    ".agents/agents/business-analyst.toml": "fae13c56b9f06baae627240946ea439f1aa588641ab9e0796980038e10b44370",
+    ".agents/agents/developer.toml": "50bc7e9acbb95b8e1efb011cfaf049493bbcbeeb2949e64fefe64c8b25d66519",
+    ".agents/agents/qa-engineer.toml": "1aea964325d9f202ac519abd792efde2905c97116843cf6df4df3fc8944a9b81",
+    ".agents/agents/solution-architect.toml": "555b852a75c3f6bfb86bde1756b317092eb7c62ef1ead38df02df73cdc5904bd",
+    ".agents/instructions/README.md": "44724c39d727d26bdc51d4a72a754db5b75058c7fed05d772fadf3d2251f65d2",
+    ".agents/instructions/agent-routing.md": "49c5f4353835f660ab01cafb11b1d76fa78bfd4a60d88e8d269281cc1278ac2c",
+    ".agents/instructions/artifact-storage.md": "78b18c98f839b82e165f6f66ecac9d1262b5c8d6f535b09e43e801ffbcbe55a9",
+    ".agents/instructions/code-navigation.md": "ea9efa13ed47e168053e996b51f18760ca719a0352ab120dfbdb64c75727d508",
+    ".agents/instructions/project-workflow.md": "c5b1922a05a706dcbd591667d5338dfa094e45de72c1f9ffd7c7d1dc3f1c24dd",
+    ".agents/skills.lock.json": "db4fd42ca9dcfb119f3f4f1bf8aa4a6ff029f9fdb40e476254e607668a15c288",
+    ".agents/skills/.custom/business-analysis/SKILL.md": "ac6cc35591e1d014ad0da1f15dc7dd45d1227b1a1684621f2ba11af40861a7d4",
+    ".agents/skills/.custom/codex-role-config/SKILL.md": "24fa379ca1b6c45387624b98e0acc648b2c6ff0e61c284438a3353459ae9222a",
+    ".agents/skills/.custom/file-checksums/SKILL.md": "f1ce3973cde5631defbdccc47ae19fd4a151727248f5fd80eef660e18cad6dd9",
+    ".agents/skills/.custom/file-checksums/tools/verify-skill-lock.ps1": "ded0ffb30c6bcbe50e5228c645b756031a35bee619342da733bf964d4ba67ce4",
+    ".agents/skills/.custom/solution-architecture/SKILL.md": "ef58098dca4e8d262633c76f90f5a5ad5857fd9e69c2234787e7e2ee35908a0e",
+    ".agents/skills/.custom/verify-change/SKILL.md": "78052e290623758914583dfa8996f7e285c54456e122e07f00a6888c8baa412b",
+    ".agents/skills/.custom/web-caching/SKILL.md": "5ec7382c642b97e0bd937b33aa7550e1346ac8576351ffe9811e7b82a6851b6a",
+    ".agents/skills/.custom/web-caching/tools/cache-common.ps1": "ad2a564bb7541cc6853df0f9121c577c4c95d866c5bbe3567b60fd5d7853e7f9",
+    ".agents/skills/.custom/web-caching/tools/find-cached-page.ps1": "cb51c6c03bc49d18ce98f66a682133f6f89e12690b6effa3ca4fd7a89cc52ab7",
+    ".agents/skills/.custom/web-caching/tools/remove-obsolete-cache.ps1": "2e8e046bd80444fd7e32f22a1346d83c95ada54537d2ee08f7aec04670aacca6",
+    ".agents/templates/adr.md": "5b414555302918c21d8c6ad77959a760d23fabe11f94a15c135335e0a4833d4c",
+    ".agents/templates/architecture.md": "00972fa97a3fa7101a93292d0ae19805486fec3b1da9fc5aaa9d2e3a0312f12b",
+    ".agents/templates/design.md": "06a7c030142bacbb36093e82dc817c8bafb48d2a112afddbdce85b6e8ee8cc80",
+    ".agents/templates/plan.md": "6c6c4aa9a07beeedb563bfe76411375c50a94525651c2f1d5959fb6e54cda6c9",
+    ".agents/templates/requirements.md": "ea7a8e86b1f00a17506c993fcc24e74f3d2c18657d6ae9d632253ddbbe92ee71",
+    "AGENTS.md": "eb1e30c9a81f76a75647ccd7234997aeef168f6f22feec2267cb3a410e5cbdab",
+    "CLAUDE.md": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+    "GEMINI.md": "42fbbc9d55ee0d149c90e4bf93abe8b7278a5482b232be6f5bfc59cc0465e694",
+    "README.md": "7a5edb3bb3b794d713cdd0f3c75a420a4194933a32ca56a1209ba3d539c57d43"
+  },
+  "consumerPackage": {
+    "archiveSha256": "b060397be6d02904a1c40faba4a5261a392034a3f440d382386320d7fbd9ad7b",
+    "manifestSha256": "141b5e1be3d74ccaef24e05d08857238a35c40b4cb9fc53cd61a9d651390df19"
+  }
+}

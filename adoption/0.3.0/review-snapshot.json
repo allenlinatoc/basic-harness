@@ -1,0 +1,147 @@
+{
+  "formatVersion": 1,
+  "version": "0.3.0",
+  "manifestSha256": "731a1c2ff1623b86d35637a276a2d8a789901d8f1402ff1c531fe3463705f8f1",
+  "entries": [
+    {
+      "path": ".agents/agents/business-analyst.toml",
+      "beforeSha256": null,
+      "afterSha256": "fae13c56b9f06baae627240946ea439f1aa588641ab9e0796980038e10b44370",
+      "origin": "release",
+      "upstreamSha256": "fae13c56b9f06baae627240946ea439f1aa588641ab9e0796980038e10b44370"
+    },
+    {
+      "path": ".agents/agents/developer.toml",
+      "beforeSha256": null,
+      "afterSha256": "50bc7e9acbb95b8e1efb011cfaf049493bbcbeeb2949e64fefe64c8b25d66519",
+      "origin": "release",
+      "upstreamSha256": "50bc7e9acbb95b8e1efb011cfaf049493bbcbeeb2949e64fefe64c8b25d66519"
+    },
+    {
+      "path": ".agents/agents/qa-engineer.toml",
+      "beforeSha256": null,
+      "afterSha256": "1aea964325d9f202ac519abd792efde2905c97116843cf6df4df3fc8944a9b81",
+      "origin": "release",
+      "upstreamSha256": "1aea964325d9f202ac519abd792efde2905c97116843cf6df4df3fc8944a9b81"
+    },
+    {
+      "path": ".agents/agents/solution-architect.toml",
+      "beforeSha256": null,
+      "afterSha256": "555b852a75c3f6bfb86bde1756b317092eb7c62ef1ead38df02df73cdc5904bd",
+      "origin": "release",
+      "upstreamSha256": "555b852a75c3f6bfb86bde1756b317092eb7c62ef1ead38df02df73cdc5904bd"
+    },
+    {
+      "path": ".agents/instructions/README.md",
+      "beforeSha256": "8e1ae024fb1c71f2cebc63c13214c718b67155d61ca90d92af07e8004f1b2e52",
+      "afterSha256": "b315b1a28ea3969431a8c1e9ef9630099ee8e3701c39ae69fd6563cd5d2e4e5e",
+      "origin": "merge",
+      "upstreamSha256": "44724c39d727d26bdc51d4a72a754db5b75058c7fed05d772fadf3d2251f65d2"
+    },
+    {
+      "path": ".agents/instructions/agent-routing.md",
+      "beforeSha256": null,
+      "afterSha256": "49c5f4353835f660ab01cafb11b1d76fa78bfd4a60d88e8d269281cc1278ac2c",
+      "origin": "release",
+      "upstreamSha256": "49c5f4353835f660ab01cafb11b1d76fa78bfd4a60d88e8d269281cc1278ac2c"
+    },
+    {
+      "path": ".agents/instructions/artifact-storage.md",
+      "beforeSha256": null,
+      "afterSha256": "78b18c98f839b82e165f6f66ecac9d1262b5c8d6f535b09e43e801ffbcbe55a9",
+      "origin": "release",
+      "upstreamSha256": "78b18c98f839b82e165f6f66ecac9d1262b5c8d6f535b09e43e801ffbcbe55a9"
+    },
+    {
+      "path": ".agents/instructions/code-navigation.md",
+      "beforeSha256": null,
+      "afterSha256": "ea9efa13ed47e168053e996b51f18760ca719a0352ab120dfbdb64c75727d508",
+      "origin": "release",
+      "upstreamSha256": "ea9efa13ed47e168053e996b51f18760ca719a0352ab120dfbdb64c75727d508"
+    },
+    {
+      "path": ".agents/instructions/project-workflow.md",
+      "beforeSha256": "9024add4f44880aae5d068a01a17b488aef2ca4657219e899615b44ad19d464b",
+      "afterSha256": "7240c3c0364d4df29f702b7600a2d22a77d164d05f25cda3a532966cb1540717",
+      "origin": "merge",
+      "upstreamSha256": "c5b1922a05a706dcbd591667d5338dfa094e45de72c1f9ffd7c7d1dc3f1c24dd"
+    },
+    {
+      "path": ".agents/skills.lock.json",
+      "beforeSha256": null,
+      "afterSha256": "3bc2f515251f0efd3fc6116b871077f95eddae03bc0d52b7561d1c93970d10a2",
+      "origin": "release",
+      "upstreamSha256": "3bc2f515251f0efd3fc6116b871077f95eddae03bc0d52b7561d1c93970d10a2"
+    },
+    {
+      "path": ".agents/skills/.custom/business-analysis/SKILL.md",
+      "beforeSha256": null,
+      "afterSha256": "ac6cc35591e1d014ad0da1f15dc7dd45d1227b1a1684621f2ba11af40861a7d4",
+      "origin": "release",
+      "upstreamSha256": "ac6cc35591e1d014ad0da1f15dc7dd45d1227b1a1684621f2ba11af40861a7d4"
+    },
+    {
+      "path": ".agents/skills/.custom/solution-architecture/SKILL.md",
+      "beforeSha256": null,
+      "afterSha256": "ef58098dca4e8d262633c76f90f5a5ad5857fd9e69c2234787e7e2ee35908a0e",
+      "origin": "release",
+      "upstreamSha256": "ef58098dca4e8d262633c76f90f5a5ad5857fd9e69c2234787e7e2ee35908a0e"
+    },
+    {
+      "path": ".agents/skills/.custom/verify-change/SKILL.md",
+      "beforeSha256": null,
+      "afterSha256": "78052e290623758914583dfa8996f7e285c54456e122e07f00a6888c8baa412b",
+      "origin": "release",
+      "upstreamSha256": "78052e290623758914583dfa8996f7e285c54456e122e07f00a6888c8baa412b"
+    },
+    {
+      "path": ".agents/skills/verify-change/SKILL.md",
+      "beforeSha256": "f80e7ca27be7fd4543e9a9c9dd7c49160d2e689d8266bd786601090147f007bc",
+      "afterSha256": null,
+      "origin": "remove",
+      "upstreamSha256": null
+    },
+    {
+      "path": ".agents/templates/adr.md",
+      "beforeSha256": null,
+      "afterSha256": "5b414555302918c21d8c6ad77959a760d23fabe11f94a15c135335e0a4833d4c",
+      "origin": "release",
+      "upstreamSha256": "5b414555302918c21d8c6ad77959a760d23fabe11f94a15c135335e0a4833d4c"
+    },
+    {
+      "path": ".agents/templates/architecture.md",
+      "beforeSha256": null,
+      "afterSha256": "00972fa97a3fa7101a93292d0ae19805486fec3b1da9fc5aaa9d2e3a0312f12b",
+      "origin": "release",
+      "upstreamSha256": "00972fa97a3fa7101a93292d0ae19805486fec3b1da9fc5aaa9d2e3a0312f12b"
+    },
+    {
+      "path": ".agents/templates/design.md",
+      "beforeSha256": null,
+      "afterSha256": "06a7c030142bacbb36093e82dc817c8bafb48d2a112afddbdce85b6e8ee8cc80",
+      "origin": "release",
+      "upstreamSha256": "06a7c030142bacbb36093e82dc817c8bafb48d2a112afddbdce85b6e8ee8cc80"
+    },
+    {
+      "path": ".agents/templates/plan.md",
+      "beforeSha256": null,
+      "afterSha256": "6c6c4aa9a07beeedb563bfe76411375c50a94525651c2f1d5959fb6e54cda6c9",
+      "origin": "release",
+      "upstreamSha256": "6c6c4aa9a07beeedb563bfe76411375c50a94525651c2f1d5959fb6e54cda6c9"
+    },
+    {
+      "path": ".agents/templates/requirements.md",
+      "beforeSha256": null,
+      "afterSha256": "ea7a8e86b1f00a17506c993fcc24e74f3d2c18657d6ae9d632253ddbbe92ee71",
+      "origin": "release",
+      "upstreamSha256": "ea7a8e86b1f00a17506c993fcc24e74f3d2c18657d6ae9d632253ddbbe92ee71"
+    },
+    {
+      "path": "AGENTS.md",
+      "beforeSha256": "3f74d6334c7e441f84ee25574c21305419059a99e6cc5a4013f608fcc09f094c",
+      "afterSha256": "858cc76feb17fe02f8831bdba41c1d5b6f1d6498af0208817908afc425ef28c4",
+      "origin": "merge",
+      "upstreamSha256": "eb1e30c9a81f76a75647ccd7234997aeef168f6f22feec2267cb3a410e5cbdab"
+    }
+  ]
+}

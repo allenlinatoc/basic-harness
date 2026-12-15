@@ -1,0 +1,48 @@
+{
+    "formatVersion":  1,
+    "folderSha256Format":  "SHA-256 of UTF-8 lines containing lowercase file SHA-256, two spaces, skill-relative path with /, and LF, sorted ordinally with a final LF",
+    "skills":  [
+                   {
+                       "name":  "verify-change",
+                       "origin":  "project-authored",
+                       "source":  {
+                                      "path":  ".custom/verify-change"
+                                  },
+                       "files":  [
+                                     {
+                                         "sha256":  "78052e290623758914583dfa8996f7e285c54456e122e07f00a6888c8baa412b",
+                                         "path":  "SKILL.md"
+                                     }
+                                 ],
+                       "folderSha256":  "5bd0b8e17f122e1e66714b36a2837a55daa2aa7ea41436f0bfddb4f564afb1e9"
+                   },
+                   {
+                       "name":  "business-analysis",
+                       "origin":  "project-authored",
+                       "source":  {
+                                      "path":  ".custom/business-analysis"
+                                  },
+                       "files":  [
+                                     {
+                                         "sha256":  "ac6cc35591e1d014ad0da1f15dc7dd45d1227b1a1684621f2ba11af40861a7d4",
+                                         "path":  "SKILL.md"
+                                     }
+                                 ],
+                       "folderSha256":  "d4ac800910f2b540dfba6d66c742ed322457d0d17a2d77cbc74094a59d3532d9"
+                   },
+                   {
+                       "name":  "solution-architecture",
+                       "origin":  "project-authored",
+                       "source":  {
+                                      "path":  ".custom/solution-architecture"
+                                  },
+                       "files":  [
+                                     {
+                                         "sha256":  "ef58098dca4e8d262633c76f90f5a5ad5857fd9e69c2234787e7e2ee35908a0e",
+                                         "path":  "SKILL.md"
+                                     }
+                                 ],
+                       "folderSha256":  "268cd33e672b648b21eba85e91ad981d52ea62673d801313ba594adc166709f1"
+                   }
+               ]
+}

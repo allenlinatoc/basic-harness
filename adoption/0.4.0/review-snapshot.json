@@ -1,0 +1,63 @@
+{
+  "formatVersion": 1,
+  "version": "0.4.0",
+  "manifestSha256": "9dc53751bcb2cd27ff054e51b390ef0c26fcc6eb224b2cb6c5c1f1e026c5873f",
+  "entries": [
+    {
+      "path": ".agents/skills.lock.json",
+      "beforeSha256": "3bc2f515251f0efd3fc6116b871077f95eddae03bc0d52b7561d1c93970d10a2",
+      "afterSha256": "db4fd42ca9dcfb119f3f4f1bf8aa4a6ff029f9fdb40e476254e607668a15c288",
+      "origin": "release",
+      "upstreamSha256": "db4fd42ca9dcfb119f3f4f1bf8aa4a6ff029f9fdb40e476254e607668a15c288"
+    },
+    {
+      "path": ".agents/skills/.custom/codex-role-config/SKILL.md",
+      "beforeSha256": null,
+      "afterSha256": "24fa379ca1b6c45387624b98e0acc648b2c6ff0e61c284438a3353459ae9222a",
+      "origin": "release",
+      "upstreamSha256": "24fa379ca1b6c45387624b98e0acc648b2c6ff0e61c284438a3353459ae9222a"
+    },
+    {
+      "path": ".agents/skills/.custom/file-checksums/SKILL.md",
+      "beforeSha256": null,
+      "afterSha256": "f1ce3973cde5631defbdccc47ae19fd4a151727248f5fd80eef660e18cad6dd9",
+      "origin": "release",
+      "upstreamSha256": "f1ce3973cde5631defbdccc47ae19fd4a151727248f5fd80eef660e18cad6dd9"
+    },
+    {
+      "path": ".agents/skills/.custom/file-checksums/tools/verify-skill-lock.ps1",
+      "beforeSha256": null,
+      "afterSha256": "ded0ffb30c6bcbe50e5228c645b756031a35bee619342da733bf964d4ba67ce4",
+      "origin": "release",
+      "upstreamSha256": "ded0ffb30c6bcbe50e5228c645b756031a35bee619342da733bf964d4ba67ce4"
+    },
+    {
+      "path": ".agents/skills/.custom/web-caching/SKILL.md",
+      "beforeSha256": null,
+      "afterSha256": "5ec7382c642b97e0bd937b33aa7550e1346ac8576351ffe9811e7b82a6851b6a",
+      "origin": "release",
+      "upstreamSha256": "5ec7382c642b97e0bd937b33aa7550e1346ac8576351ffe9811e7b82a6851b6a"
+    },
+    {
+      "path": ".agents/skills/.custom/web-caching/tools/cache-common.ps1",
+      "beforeSha256": null,
+      "afterSha256": "ad2a564bb7541cc6853df0f9121c577c4c95d866c5bbe3567b60fd5d7853e7f9",
+      "origin": "release",
+      "upstreamSha256": "ad2a564bb7541cc6853df0f9121c577c4c95d866c5bbe3567b60fd5d7853e7f9"
+    },
+    {
+      "path": ".agents/skills/.custom/web-caching/tools/find-cached-page.ps1",
+      "beforeSha256": null,
+      "afterSha256": "cb51c6c03bc49d18ce98f66a682133f6f89e12690b6effa3ca4fd7a89cc52ab7",
+      "origin": "release",
+      "upstreamSha256": "cb51c6c03bc49d18ce98f66a682133f6f89e12690b6effa3ca4fd7a89cc52ab7"
+    },
+    {
+      "path": ".agents/skills/.custom/web-caching/tools/remove-obsolete-cache.ps1",
+      "beforeSha256": null,
+      "afterSha256": "2e8e046bd80444fd7e32f22a1346d83c95ada54537d2ee08f7aec04670aacca6",
+      "origin": "release",
+      "upstreamSha256": "2e8e046bd80444fd7e32f22a1346d83c95ada54537d2ee08f7aec04670aacca6"
+    }
+  ]
+}
