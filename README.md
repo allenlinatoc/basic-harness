@@ -6,7 +6,7 @@ For a new project, use the copy-ready scaffold in `dist/<version>/harness/` and 
 
 ## Developing the starter
 
-The editable starter lives in `src/`. Published, copy-ready releases live in `dist/<version>/harness/`, accompanied by their manifest and changelog. `AGENTS.md` and `.agents/` at the repository root govern work on this repository. See [the migration inventory](HARNESS-MIGRATION.md) for how the starter was derived.
+The editable starter lives in `src/`. Published, copy-ready releases live in `dist/<version>/harness/`, accompanied by their manifest and changelog. `AGENTS.md` and `.agents/` at the repository root govern work on this repository.
 
 With Python 3.11 or newer, run `python tools/harness_release.py validate` to validate the starter and `python -m unittest discover -s tools -p "test_*.py" -v` to exercise the release tooling. Run `python tools/harness_release.py publish 1.0.0 --notes "Explain the changes, reason and migration impact" --user-facing-session` in a user-facing session to publish a new version. Use the next version for subsequent releases. Run `python tools/harness_release.py pending` to recover pending reviews or `python tools/harness_release.py preview 1.0.0` to review a specific version against the live files. The output includes the manifest digest, changelog and file-level preview. Record an actual decision with `record-decision <version> <manifest-sha256> <approved|deferred|declined> [approved-path ...]`. For approval, provide `--snapshot <file> --snapshot-sha256 <digest>` and list the reviewed release paths explicitly. Recording a decision does not apply files.
 
